@@ -9,7 +9,7 @@
     - nodeJs
     - express js
     - peerJs
-    - vercel or natlify (sever less)
+    - vercel (sever less)
 ## tech use for call
   - peer js
   - 
