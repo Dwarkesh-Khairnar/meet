@@ -12,7 +12,7 @@
     - vercel (sever less)
 ## tech use for call
   - peer js
-  - 
+    in build package 
 - ### its not good his loss connection and loss same words on call
 
 ### flow and use diagram 
