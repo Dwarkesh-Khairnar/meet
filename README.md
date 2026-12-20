@@ -1,8 +1,8 @@
 # Meeting Component (Peer.js)
 
-- ### this is prebilde component that replica of google meet
+- ### This is prebilde component that replica of google meet
 
-  ## teck stack
+  ## Teck stack
     - html
     - css (Tailwind)
     - js
@@ -10,12 +10,12 @@
     - express js
     - peerJs
     - vercel (sever less)
-## tech use for call
+## Tech use for call
   - peer js
     in build package 
-- ### its not good his loss connection and loss same words on call
+- ### Its not good his loss connection and loss same words on call
 
-### flow and use diagram 
+### Flow and use diagram 
  - connection method 
 
                                         start
